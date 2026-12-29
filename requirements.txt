@@ -1,0 +1,4 @@
+anthropic>=1.0
+evidently==0.7.23
+pandas>=2,<3
+pydantic>=2
